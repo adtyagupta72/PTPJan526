@@ -3450,92 +3450,116 @@ let contact =
 
 
 
-class child extends Guardian
-{
-    constructor(name,age,course)
-    {
-        super(name,age);
-        this.course = course ;
-    }
-}
+// class child extends Guardian
+// {
+//     constructor(name,age,course)
+//     {
+//         super(name,age);
+//         this.course = course ;
+//     }
+// }
 
-let child1 = new child("zeeshan",21 , "BCA")
-console.log(child1)
-let child2 = new child("shahnawaz",22,"mca")
-console.log(child2)
+// let child1 = new child("zeeshan",21 , "BCA")
+// console.log(child1)
+// let child2 = new child("shahnawaz",22,"mca")
+// console.log(child2)
 
-class Person
-{
-    constructor(name,age)
-    {
-        this.name = name ;
-        this.age = age;
-    }
-    introduce()
-    {
-        console.log(this.name)
-        console.log(this.age)
-    }
-}
+// class Person
+// {
+//     constructor(name,age)
+//     {
+//         this.name = name ;
+//         this.age = age;
+//     }
+//     introduce()
+//     {
+//         console.log(this.name)
+//         console.log(this.age)
+//     }
+// }
 
-class Student extends Person
-{
-    constructor(name,age,course)
-    {
-        super(name,age);
-        this.course = course;
-    }
-      introduce()
-    {
-        super.introduce();
-      console.log(this.course)
-    }
-}
+// class Student extends Person
+// {
+//     constructor(name,age,course)
+//     {
+//         super(name,age);
+//         this.course = course;
+//     }
+//       introduce()
+//     {
+//         super.introduce();
+//       console.log(this.course)
+//     }
+// }
 
 
-class Teacher extends Person
-{
-    constructor(name,age,subject)
-    {
-        super(name,age);
-        this.subject =subject ;
-    }
-      introduce()
-    {
-       super.introduce();
-      console.log(this.subject)
-    }
-}
+// class Teacher extends Person
+// {
+//     constructor(name,age,subject)
+//     {
+//         super(name,age);
+//         this.subject =subject ;
+//     }
+//       introduce()
+//     {
+//        super.introduce();
+//       console.log(this.subject)
+//     }
+// }
 
-let student1 = new Student(" zeeshan",21,"bca")
-let teacher1 = new Teacher("Pankaj",39,"DBMS")
+// let student1 = new Student(" zeeshan",21,"bca")
+// let teacher1 = new Teacher("Pankaj",39,"DBMS")
 
-student1.introduce();
-teacher1.introduce();
+// student1.introduce();
+// teacher1.introduce();
 
-class Vehicle
-{
-    constructor(Speed,tyres,avg)
-    {
-        this.tyre = tyres;
-        this.Speed = Speed;
-        this.avg = avg;
-    }
+// class Vehicle
+// {
+//     constructor(Speed,tyres,avg)
+//     {
+//         this.tyre = tyres;
+//         this.Speed = Speed;
+//         this.avg = avg;
+//     }
     
-}
+// }
 
-class Bus extends Vehicle 
-{
-    constructor(Speed,tyres,avg,color)
-    {
-        super(Speed,tyres,avg);
-        this.color = color;
-    }
+// class Bus extends Vehicle 
+// {
+//     constructor(Speed,tyres,avg,color)
+//     {
+//         super(Speed,tyres,avg);
+//         this.color = color;
+//     }
     
+// }
+
+// let bus = new Vehicle("25km",4,40,"yellow")
+// // Bus.color("blue")
+// console.log(bus)
+
+// let myMap = new Map([["Name","Zeeshan"],["Class","BCA"]])
+
+
+
+// console.log(myMap.get("Class"))
+// console.log(myMap.set("Age",21))
+// console.log(myMap)
+// console.log(myMap.size)
+
+let student =
+{
+    "name": "zeeshan",
+    "age":21
+
 }
 
-let bus = new Vehicle("25km",4,40,"yellow")
-// Bus.color("blue")
-console.log(bus)
+let stu1 = JSON.stringify(student)
+console.log(stu1)
+console.log(typeof stu1)
+
+stu2 = JSON.parse(stu1)
+console.log(stu2)
+console.log(typeof stu2)
 
 
