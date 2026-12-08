@@ -3547,19 +3547,25 @@ let contact =
 // console.log(myMap)
 // console.log(myMap.size)
 
-let student =
-{
-    "name": "zeeshan",
-    "age":21
+// let student =
+// {
+//     "name": "zeeshan",
+//     "age":21
 
-}
+// }
 
-let stu1 = JSON.stringify(student)
-console.log(stu1)
-console.log(typeof stu1)
+// let stu1 = JSON.stringify(student)
+// console.log(stu1)
+// console.log(typeof stu1)
 
-stu2 = JSON.parse(stu1)
-console.log(stu2)
-console.log(typeof stu2)
+// stu2 = JSON.parse(stu1)
+// console.log(stu2)
+// console.log(typeof stu2)
+
+let arr = ["apple",'banana','orange']
+
+let fruit = JSON.stringify(arr)
+console.log(fruit)
+console.log(typeof fruit)
 
 
