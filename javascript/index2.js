@@ -3562,10 +3562,26 @@ let contact =
 // console.log(stu2)
 // console.log(typeof stu2)
 
-let arr = ["apple",'banana','orange']
+// let arr = ["apple",'banana','orange']
 
-let fruit = JSON.stringify(arr)
-console.log(fruit)
-console.log(typeof fruit)
+// let fruit = JSON.stringify(arr)
+// console.log(fruit)
+// console.log(typeof fruit)
 
 
+console.log(Math.ceil(10.4)) // 11
+console.log(Math.floor(10.4)) // 10
+console.log(Math.round(10.4)) //10
+console.log(`------------------
+------------------`)
+
+console.log(Math.ceil(10.5)) //11
+console.log(Math.floor(10.5)) //10
+console.log(Math.round(10.5)) // 11
+
+console.log(`------------------
+------------------`)
+
+console.log(Math.ceil(10.9)) // 11
+console.log(Math.floor(10.9)) //10
+console.log(Math.round(10.9)) // 11
