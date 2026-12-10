@@ -3569,19 +3569,50 @@ let contact =
 // console.log(typeof fruit)
 
 
-console.log(Math.ceil(10.4)) // 11
-console.log(Math.floor(10.4)) // 10
-console.log(Math.round(10.4)) //10
-console.log(`------------------
-------------------`)
+// console.log(Math.ceil(10.4)) // 11
+// console.log(Math.floor(10.4)) // 10
+// console.log(Math.round(10.4)) //10
+// console.log(`------------------
+// ------------------`)
 
-console.log(Math.ceil(10.5)) //11
-console.log(Math.floor(10.5)) //10
-console.log(Math.round(10.5)) // 11
+// console.log(Math.ceil(10.5)) //11
+// console.log(Math.floor(10.5)) //10
+// console.log(Math.round(10.5)) // 11
 
-console.log(`------------------
-------------------`)
+// console.log(`------------------
+// ------------------`)
 
-console.log(Math.ceil(10.9)) // 11
-console.log(Math.floor(10.9)) //10
-console.log(Math.round(10.9)) // 11
+// console.log(Math.ceil(10.9)) // 11
+// console.log(Math.floor(10.9)) //10
+// console.log(Math.round(10.9)) // 11
+
+// let arr = [10,-5,20,100,130]
+// let minimum = Math.min(...arr)
+// console.log(minimum)
+// let maximum = Math.max(...arr)
+// console.log(maximum)
+
+// console.log(Math.pow(2,3))
+// console.log(2**3)
+
+
+// let re1 = new RegExp('c.t')
+// let re2 = /c.t/
+// console.log(re1.exec("cat")) // -> true
+// console.log(re2.test("cut")) // -> true
+// console.log(re2.test("ct")) // -> 
+
+// let re = /c.t/
+// console.log(re.exec("haircut"))
+//  console.log(re.exec("cdt")) 
+
+// let spelling = new RegExp('^[a-zA-Z0-9._%+-]+@gmail\\.com$')
+// let result = spelling.exec("zeeshan@gmail.com")
+// console.log(result)
+
+let re = /c.t/
+let str = "dog and cat"
+console.log(str.match(re)) 
+console.log(str.search(re)) 
+console.log(str.replace(re, 'unicorn')) 
+console.log(str) 
